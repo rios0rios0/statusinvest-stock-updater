@@ -49,7 +49,7 @@ statusinvest-stock-updater/
 ├── tsconfig.json                 # TypeScript compiler options
 ├── yarn.lock                     # Locked dependency versions
 ├── LICENSE                       # MIT license
-├── .gitignore                    # Ignores dist/, node_modules/, and Yarn Berry state files
+├── .gitignore                    # Generated pipelines block (CI outputs), plus dist/, node_modules/, Yarn Berry state
 ├── CHANGELOG.md                  # Release history
 ├── AGENTS.md                     # Shared AI-agent guidance
 ├── CLAUDE.md                     # Imports AGENTS.md for Claude Code

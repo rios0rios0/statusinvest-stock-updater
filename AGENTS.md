@@ -18,7 +18,6 @@ No automated tests exist; a clean `yarn build` is the baseline check. `yarn buil
 ## Conventions
 
 - Always use `yarn`, never `npm`. The `packageManager` field in `package.json` pins Yarn Berry 4.x.
-- TypeScript strict mode is enabled; all code must compile without errors.
 - Never commit a real Alpha Vantage API key — the placeholder `YOUR_ALPHA_VANTAGE_API_KEY` must remain.
 - `dist/` is gitignored; never commit compiled output.
 - `.autobump.yaml` keeps the `manifest.json` version in sync with `package.json`; never bump either by hand.
