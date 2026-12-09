@@ -22,6 +22,16 @@ Exceptions are acceptable depending on the circumstances (critical bug fixes tha
 
 ## [Unreleased]
 
+## [0.4.3] - 2026-12-09
+
+### Changed
+
+- updated the shared ignore rules of `rios0rios0/pipelines` in `.gitignore`
+
+### Removed
+
+- removed the redundant strict-mode line from `AGENTS.md` and updated the `.gitignore` description in `.github/copilot-instructions.md` to cover the generated pipelines block
+
 ## [0.4.2] - 2026-11-04
 
 ### Changed
