@@ -31,6 +31,7 @@ This repository contains a **Google Chrome extension** (Manifest V3) that enhanc
 ```
 statusinvest-stock-updater/
 ├── .github/
+│   ├── CODEOWNERS                # Code owners (@rios0rios0 owns every path)
 │   ├── copilot-instructions.md   # This file
 │   ├── skills/
 │   │   └── code-review/SKILL.md  # Repository code-review skill
